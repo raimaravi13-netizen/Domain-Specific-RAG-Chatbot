@@ -1,17 +1,16 @@
-
 Test_ID,Question,Expected_Result
-1,What is this document about?,Summarize the main topic
-2,What are the key objectives?,Identify the objectives
-3,What are the main features?,List the features
-4,What technologies are used?,Identify the technologies
-5,Explain the system architecture,Describe the architecture
-6,What is the project workflow?,Explain the workflow
-7,What are the advantages?,List the advantages
-8,What are the limitations?,Identify limitations
-9,What are the main modules?,List the modules
-10,Explain the implementation,Describe implementation
-11,What is the conclusion?,Summarize the conclusion
-12,What are the future enhancements?,Identify future work
-13,Who are the intended users?,Identify target users
-14,What problem does this project solve?,Explain the problem
-15,What are the important results?,Summarize the results
+What is this document about?,Summarize the main topic
+What are the key objectives?,Identify the objectives
+What are the main features?,List the features
+What technologies are used?,Identify the technologies
+Explain the system architecture,Describe the architecture
+What is the project workflow?,Explain the workflow
+What are the advantages?,List the advantages
+What are the limitations?,Identify limitations
+What are the main modules?,List the modules
+Explain the implementation,Describe implementation
+What is the conclusion?,Summarize the conclusion
+What are the future enhancements?,Identify future work
+Who are the intended users?,Identify target users
+What problem does this project solve?,Explain the problem
+What are the important results?,Summarize the results
