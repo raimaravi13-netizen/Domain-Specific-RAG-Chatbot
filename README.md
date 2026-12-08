@@ -36,6 +36,9 @@ It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information fr
 6. Retrieve relevant chunks based on user questions.
 7. Generate answers using the retrieved context.
 8. Display answers with source information.
+   ## System Architecture
+
+![RAG Chatbot Architecture](architecture.png)
 
 ## How to Run
 1. Open the notebook in Google Colab.
