@@ -51,5 +51,5 @@ It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information fr
 ## Project Status
 Core implementation completed and chatbot tested successfully.
 
-## Team Project
+##  Project
 Domain-Specific RAG Chatbot for PDF Question Answering
